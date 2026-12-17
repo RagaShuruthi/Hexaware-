@@ -1,0 +1,17 @@
+Issue ID,Issue Type,Summary,Description,Priority,Story Points,Epic Name,Parent ID,Labels
+1,Epic,Booking,"Doctor search, slot selection, concurrency-safe booking, and confirmation.",Highest,,Booking,,set3
+2,Epic,Rescheduling and Cancellation,"Rescheduling appointments, cancelling to free slots, and policy notice.",High,,Rescheduling and Cancellation,,set3
+3,Epic,Reminders,"Automated 24h/2h reminders, one-tap confirm/cancel, and channel preferences.",Medium,,Reminders,,set3
+4,Epic,Doctor Schedule Management,"Weekly consultation hours, leave blocking, and receptionist daily view.",Highest,,Doctor Schedule Management,,set3
+5,Story,Search doctors by specialty and branch,"As a patient, I want to search for doctors by specialty, hospital branch, or name, so that I can find the right specialist near me.",Highest,2,,1,set3
+6,Story,View available slots and book appointment,"As a patient, I want to view a doctor's available date and time slots and book an appointment, so that I can confirm a consultation at a convenient time. (Includes slot already taken handling)",Highest,5,,1,set3
+7,Story,Receive instant booking confirmation,"As a patient, I want to receive an instant booking confirmation with appointment ID, clinic room, and doctor details, so that I have all details for my visit.",Highest,2,,1,set3
+8,Story,Reschedule upcoming appointment,"As a patient, I want to reschedule an upcoming appointment to a new available slot, so that I can adjust my visit if my plans change.",High,3,,2,set3
+9,Story,Cancel upcoming appointment,"As a patient, I want to cancel an upcoming appointment, so that the slot is freed up for another patient.",Highest,2,,2,set3
+10,Story,View cancellation/rescheduling policy before change,"As a patient, I want to view a clear cancellation/rescheduling policy before confirming a change, so that I understand any late-cancellation rules independently of reminders. (Rewritten after INVEST)",Low,1,,2,set3
+11,Story,Receive automated 24h and 2h reminders,"As a patient, I want to receive an automated push/SMS reminder 24 hours and 2 hours before my appointment, so that I remember to attend on time.",High,5,,3,set3
+12,Story,Confirm or cancel directly from reminder,"As a patient, I want to tap Confirm or Cancel directly from my reminder notification, so that the clinic knows whether I am attending.",Medium,3,,3,set3
+13,Story,Manage reminder channel preferences,"As a patient, I want to manage my reminder preferences (Push, SMS, or Email), so that I am notified in the way I prefer.",Low,2,,3,set3
+14,Story,Publish weekly consultation hours and slot duration,"As a doctor, I want to publish my weekly consultation hours and slot duration (e.g., 15 mins), so that patients can only book when I am available.",Highest,3,,4,set3
+15,Story,Block leave days or emergency unavailability,"As a doctor, I want to block off leave days or emergency unavailability, so that no new appointments are booked during my absence.",High,3,,4,set3
+16,Story,View doctor daily appointment list (<2s load),"As a clinic receptionist, I want to view a doctor's daily appointment list sorted chronologically with patient name, booking ID, and check-in status loading within 2 seconds, so that patient check-in runs smoothly. (Rewritten after INVEST)",Medium,2,,4,set3

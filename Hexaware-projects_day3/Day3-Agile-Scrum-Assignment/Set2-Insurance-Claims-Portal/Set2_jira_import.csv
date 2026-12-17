@@ -1,0 +1,19 @@
+Issue ID,Issue Type,Summary,Description,Priority,Story Points,Epic Name,Parent ID,Labels
+1,Epic,Claim Registration,"Policy selection, incident entry, draft saving, and claim reference generation.",Highest,,Claim Registration,,set2
+2,Epic,Document Upload,"Uploading evidence, preview/delete, and virus-scanning/compression.",High,,Document Upload,,set2
+3,Epic,Claim Tracking,"Visual status timeline, adjuster notes, and claim search/filtering.",High,,Claim Tracking,,set2
+4,Epic,Settlement Notifications,"Email/SMS alerts, notification preferences, and payout breakdown.",Medium,,Settlement Notifications,,set2
+5,Story,Log in and select active policy,"As a policyholder, I want to log in and select my active policy, so that my claim is automatically linked to the right coverage.",Highest,3,,1,set2
+6,Story,Enter incident details and submit claim,"As a policyholder, I want to enter incident details (date, type, description, estimated amount) and submit a claim, so that my claim is officially registered.",Highest,5,,1,set2
+7,Story,Save and resume draft claim,"As a policyholder, I want to save an incomplete claim as a draft and resume it later, so that I do not lose my progress if I need to gather more details.",Medium,3,,1,set2
+8,Story,Receive unique Claim Reference Number,"As a policyholder, I want to receive a unique Claim Reference Number immediately upon submission, so that I can quote it in future communications.",Highest,1,,1,set2
+9,Story,Upload and tag supporting documents,"As a policyholder, I want to upload supporting documents (PDF, JPG, PNG) and tag each file by type (Invoice, Police Report, ID), so that adjusters can review complete evidence.",Highest,5,,2,set2
+10,Story,"Preview, replace, or delete uploaded files","As a policyholder, I want to preview, replace, or delete uploaded files before finalising, so that I only submit clear and accurate documents.",Medium,3,,2,set2
+11,Story,Auto virus-scan and compress uploaded documents,"As a claims adjuster, I want uploaded documents to be automatically virus-scanned and compressed, so that the portal stays secure and loads quickly. (Outlier: 8 pts)",High,8,,2,set2
+12,Story,View visual claim status timeline,"As a policyholder, I want to view a visual status timeline (Submitted, Under Review, Additional Info Needed, Approved, Settled), so that I know the exact stage of my claim.",High,3,,3,set2
+13,Story,View adjuster notes and document requests,"As a policyholder, I want to see the assigned adjuster's notes or requests for missing documents, so that I can respond quickly and avoid delays.",High,3,,3,set2
+14,Story,Filter and search past and active claims,"As a policyholder, I want to filter and search my past and active claims by date or status, so that I can easily find a specific claim.",Low,2,,3,set2
+15,Story,Receive automated email status alert,"As a policyholder, I want to receive an automated email notification whenever my claim status changes or is settled, so that I am promptly informed. (Vertical Split 11A)",High,3,,4,set2
+16,Story,Receive SMS alert and download settlement PDF,"As a policyholder, I want to receive an SMS alert when my claim is settled with a link to download my settlement breakdown PDF, so that I have instant confirmation and a formal record. (Vertical Split 11B)",Medium,5,,4,set2
+17,Story,Configure notification preferences,"As a policyholder, I want to configure my notification preferences (Email, SMS, or both), so that I receive updates through my preferred channel.",Low,2,,4,set2
+18,Story,View approved payout and deductibles breakdown,"As a policyholder, I want to view the approved payout amount, deductibles applied, and expected bank transfer date, so that I understand how my settlement was calculated.",Medium,3,,4,set2
