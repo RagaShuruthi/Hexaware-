@@ -1,0 +1,19 @@
+SET 1 - CURSOR VERSUS SET-BASED FOLLOW-UP
+
+The cursor procedure fetches each overdue Pending order one at a time and inserts
+a follow-up row for that order. This is easy to understand when each row needs
+different procedural work, but it incurs repeated fetch/loop/insert overhead and
+holds resources while processing.
+
+The set-based procedure performs the same task with one INSERT ... SELECT and a
+NOT EXISTS check. SQL Server can optimize the operation as a relational plan,
+so it is generally shorter, easier to maintain, and faster for many rows.
+
+Both versions avoid duplicate follow-ups by checking FollowUp before inserting.
+Run each version against the same reset sample data to compare fairly. Capture
+elapsed time with SSMS client statistics or SET STATISTICS TIME ON; do not claim
+a fixed timing because it depends on row count, indexes, server load and hardware.
+
+A SQL Server view is a stored SELECT definition evaluated by the database; it
+usually reflects current underlying data. A MongoDB view is a read-only
+aggregation pipeline over a source collection, created with db.createView().

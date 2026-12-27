@@ -1,0 +1,21 @@
+SET 3 - CURSOR VERSUS SET-BASED LOW-BALANCE NOTIFICATIONS
+
+The cursor version reads each prepaid subscriber with a balance below 50 and
+inserts a reminder individually. The set-based version inserts all matching
+subscribers using one INSERT ... SELECT. Both exclude a subscriber who already
+has an unread notification created today, avoiding repeated reminders.
+
+For a small number of matching subscribers, the difference may be modest. As
+the subscriber count grows, the set-based form normally performs better because
+it avoids per-row cursor fetch and insert operations and lets SQL Server optimize
+the operation as a single relational statement.
+
+To compare execution time, enable SET STATISTICS TIME ON and execute each
+procedure against equivalent test data. Clear today's generated notifications
+between runs so both versions process the same rows. Record CPU time and elapsed
+time from the SSMS Messages tab. Do not assume or hard-code a benchmark number:
+results vary with row count, indexes, hardware and concurrent workload.
+
+The MongoDB view groups unread notification documents by subscriber and returns
+the unread count. It is a read-only aggregation view over the notificationLog
+collection.

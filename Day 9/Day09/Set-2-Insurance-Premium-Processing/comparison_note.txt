@@ -1,0 +1,16 @@
+SET 2 - CURSOR VERSUS SET-BASED POLICY LAPSE
+
+The cursor selects each eligible active policy whose renewal date has passed
+and which has no pending claim. It changes that policy to Lapsed and inserts
+an audit row. This row-by-row method is useful when each policy requires
+different procedural decisions, but it adds loop and fetch overhead.
+
+The set-based procedure updates all qualifying policies in one UPDATE statement.
+The OUTPUT clause captures the affected policy IDs and previous premiums; one
+INSERT then writes the audit rows. This is usually more efficient and concise
+for bulk work and keeps the data changes within a small number of statements.
+
+The business rule intentionally excludes policies with pending claims, matching
+the renewal validation. Compare execution fairly by restoring the same sample
+rows before each run and measuring with SET STATISTICS TIME ON or SSMS client
+statistics. Actual timing depends on data volume, indexes, and server workload.
